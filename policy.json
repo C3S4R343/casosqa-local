@@ -1,0 +1,13 @@
+{
+  "bloqueados": {
+    "rutas_permitidas": ["data/historias"],
+    "extensiones_permitidas": [".md", ".txt"],
+    "carpeta_salida": "salida",
+    "hosts_permitidos": ["127.0.0.1", "::1", "localhost"],
+    "sonda_red": ["8.8.8.8", 53]
+  },
+  "ajustables": {
+    "modelo_dir": "modelos/qwen2.5-1.5b-instruct-int4",
+    "max_new_tokens": 600
+  }
+}
